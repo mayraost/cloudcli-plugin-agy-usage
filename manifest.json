@@ -1,0 +1,13 @@
+{
+  "name": "agy-usage",
+  "displayName": "Antigravity Usage",
+  "version": "1.0.0",
+  "description": "Live Antigravity (agy) Gemini & Claude plan-limit gauges and 30-day token/cost history.",
+  "author": "mayraost",
+  "icon": "icon.svg",
+  "type": "module",
+  "slot": "tab",
+  "entry": "dist/index.js",
+  "server": "dist/server.js",
+  "permissions": []
+}
